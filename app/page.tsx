@@ -28,6 +28,14 @@ function LinkedInIcon() {
   );
 }
 
+function XIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M17.75 3.5h2.9l-6.34 7.24L21.75 20.5h-5.84l-4.57-5.98-5.24 5.98H3.2l6.78-7.75L2.85 3.5h5.99l4.13 5.46 4.78-5.46Zm-1.02 15.28h1.6L7.97 5.13H6.25l10.48 13.65Z" fill="currentColor" />
+    </svg>
+  );
+}
+
 function GitHubIcon() {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -384,6 +392,7 @@ const socialLinks = [
   { label: "Google Scholar", href: "https://scholar.google.com/citations?user=cCXONVYAAAAJ&hl=en&oi=ao", icon: <ScholarIcon /> },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/georgeobaido/", icon: <LinkedInIcon /> },
   { label: "GitHub", href: "https://github.com/rabeshi/", icon: <GitHubIcon /> },
+  { label: "X", href: "https://x.com/Geobaido", icon: <XIcon /> },
 ];
 
 const personJsonLd = {
@@ -413,6 +422,7 @@ const personJsonLd = {
     "https://scholar.google.com/citations?user=cCXONVYAAAAJ",
     "https://www.linkedin.com/in/georgeobaido/",
     "https://github.com/rabeshi/",
+    "https://x.com/Geobaido",
   ],
 };
 

@@ -24,6 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    creator: "@Geobaido",
     title: "George Obaido | Research | Service",
     description,
   },
