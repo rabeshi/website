@@ -1,4 +1,5 @@
 import Image from "next/image";
+import PaperActions from "./PaperActions";
 
 function MailIcon() {
   return (
@@ -76,7 +77,10 @@ const publications = [
     venue: "SSRN",
     abstract:
       "The African continent faces a myriad of problems affecting its food and nutrition systems, including the double burden of malnutrition, a complex coexistence of persistent undernutrition and micronutrient deficiencies and increasing obesity and diet-related non-communicable diseases, compounded by climate change. While artificial intelligence (AI) and machine learning (ML) are rapidly transforming healthcare and medicine, their integration into global nutrition and food systems trails significantly. In this Viewpoint, we argue that Africa cannot adequately address these systematic nutrition and health challenges without harnessing the strength of AI and machine learning-based tools, technologies and approaches, concurrently with proven, effective nutrition interventions. Current barriers to integrating AI in Africa include limited financial and technological resources, a lack of prospective data and sparse dietary data, limited analytical capacity, weak AI governance, and poor private sector engagement in public-good AI. High-income countries have prioritized precision nutrition, individualized risk prediction, and individual diet assessment tools. We argue that in Africa and other low- and middle-income countries, AI can be leveraged to enhance critical functions of nutrition systems, including service delivery, behavior change communication with chatbots and local language tools, nutrition surveillance, and evidence-informed decision-making, among other roles. To unlock this potential, African countries must invest in data systems and digital infrastructure, capacity building, research and innovation ecosystems, robust governance and ethics, and equitable frameworks. Ultimately, all these require global and local collaboration and funding to ensure the continent reaches its full potential.",
-    href: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7342920",
+    pdf: "https://papers.ssrn.com/sol3/Delivery.cfm/7342920.pdf?abstractid=7342920&mirid=1",
+    doi: "10.2139/ssrn.7342920",
+    apa: "Madzorera, I., Levy-Braide, B., Nyanhanda, T., Obudulu, C., Banjaw, B. T., Moyo, G., Hai, M., & Obaido, G. (2026). Integration of Artificial Intelligence and Machine Learning into African Nutrition: Missed Opportunities for Public Health. https://doi.org/10.2139/ssrn.7342920",
+    bibtex: "@article{Madzorera_2026,\n  title = {Integration of Artificial Intelligence and Machine Learning into African Nutrition: Missed Opportunities for Public Health},\n  doi = {10.2139/ssrn.7342920},\n  publisher = {Elsevier BV},\n  author = {Madzorera, Isabel and Levy-Braide, Boma and Nyanhanda, Tafadzwa and Obudulu, Chinwe and Banjaw, Biniyam Tesfaye and Moyo, Gugulethu and Hai, Mehreen and Obaido, George},\n  year = {2026}\n}",
   },
   {
     year: "2025",
@@ -87,7 +91,10 @@ const publications = [
     venue: "Information, 16(3), 195",
     abstract:
       "Deep convolutional neural networks (CNNs) have revolutionized medical image analysis by enabling the automated learning of hierarchical features from complex medical imaging datasets. This review provides a focused analysis of CNN evolution and architectures as applied to medical image analysis, highlighting their application and performance in different medical fields, including oncology, neurology, cardiology, pulmonology, ophthalmology, dermatology, and orthopedics. The paper also explores challenges specific to medical imaging and outlines trends and future research directions. This review aims to serve as a valuable resource for researchers and practitioners in healthcare and artificial intelligence.",
-    href: "https://doi.org/10.3390/info16030195",
+    pdf: "https://www.mdpi.com/2078-2489/16/3/195/pdf",
+    doi: "10.3390/info16030195",
+    apa: "Mienye, I. D., Swart, T. G., Obaido, G., Jordan, M., & Ilono, P. (2025). Deep Convolutional Neural Networks in Medical Image Analysis: A Review. Information, 16(3), 195. https://doi.org/10.3390/info16030195",
+    bibtex: "@article{Mienye_2025,\n  title = {Deep Convolutional Neural Networks in Medical Image Analysis: A Review},\n  volume = {16},\n  doi = {10.3390/info16030195},\n  number = {3},\n  journal = {Information},\n  publisher = {MDPI AG},\n  author = {Mienye, Ibomoiye Domor and Swart, Theo G. and Obaido, George and Jordan, Matt and Ilono, Philip},\n  year = {2025},\n  month = Mar,\n  pages = {195}\n}",
   },
   {
     year: "2024",
@@ -100,7 +107,10 @@ const publications = [
     venue: "Machine Learning with Applications, 17, 100576",
     abstract:
       "Drug discovery and development is a time-consuming process that involves identifying, designing, and testing new drugs to address critical medical needs. In recent years, machine learning (ML) has played a vital role in technological advancements and has shown promising results in various drug discovery and development stages. ML can be categorized into supervised, unsupervised, semi-supervised, and reinforcement learning. Supervised learning is the most used category, helping organizations solve several real-world problems. This study presents a comprehensive survey of supervised learning algorithms in drug design and development, focusing on their learning process and succinct mathematical formulations, which are lacking in the literature. Additionally, the study discusses widely encountered challenges in applying supervised learning for drug discovery and potential solutions. This study will be beneficial to researchers and practitioners in the pharmaceutical industry as it provides a simplified yet comprehensive review of the main concepts, algorithms, challenges, and prospects in supervised learning.",
-    href: "https://doi.org/10.1016/j.mlwa.2024.100576",
+    pdf: "https://www.sciencedirect.com/science/article/pii/S2666827024000525/pdf",
+    doi: "10.1016/j.mlwa.2024.100576",
+    apa: "Obaido, G., Mienye, I. D., Egbelowo, O. F., Emmanuel, I. D., Ogunleye, A., Ogbuokiri, B., Mienye, P., & Aruleba, K. (2024). Supervised machine learning in drug discovery and development: Algorithms, applications, challenges, and prospects. Machine Learning with Applications, 17, 100576. https://doi.org/10.1016/j.mlwa.2024.100576",
+    bibtex: "@article{Obaido_2024,\n  title = {Supervised machine learning in drug discovery and development: Algorithms, applications, challenges, and prospects},\n  volume = {17},\n  doi = {10.1016/j.mlwa.2024.100576},\n  journal = {Machine Learning with Applications},\n  publisher = {Elsevier BV},\n  author = {Obaido, George and Mienye, Ibomoiye Domor and Egbelowo, Oluwaseun F. and Emmanuel, Ikiomoye Douglas and Ogunleye, Adeola and Ogbuokiri, Blessing and Mienye, Pere and Aruleba, Kehinde},\n  year = {2024},\n  month = Sept,\n  pages = {100576}\n}",
   },
   {
     year: "2024",
@@ -112,7 +122,10 @@ const publications = [
     venue: "Information, 15(9), 517",
     abstract:
       "Recurrent neural networks (RNNs) have significantly advanced the field of machine learning (ML) by enabling the effective processing of sequential data. This paper provides a comprehensive review of RNNs and their applications, highlighting advancements in architectures, such as long short-term memory (LSTM) networks, gated recurrent units (GRUs), bidirectional LSTM (BiLSTM), echo state networks (ESNs), peephole LSTM, and stacked LSTM. The study examines the application of RNNs to different domains, including natural language processing (NLP), speech recognition, time series forecasting, autonomous vehicles, and anomaly detection. Additionally, the study discusses recent innovations, such as the integration of attention mechanisms and the development of hybrid models that combine RNNs with convolutional neural networks (CNNs) and transformer architectures. This review aims to provide ML researchers and practitioners with a comprehensive overview of the current state and future directions of RNN research.",
-    href: "https://doi.org/10.3390/info15090517",
+    pdf: "https://www.mdpi.com/2078-2489/15/9/517/pdf",
+    doi: "10.3390/info15090517",
+    apa: "Mienye, I. D., Swart, T. G., & Obaido, G. (2024). Recurrent Neural Networks: A Comprehensive Review of Architectures, Variants, and Applications. Information, 15(9), 517. https://doi.org/10.3390/info15090517",
+    bibtex: "@article{Mienye_2024,\n  title = {Recurrent Neural Networks: A Comprehensive Review of Architectures, Variants, and Applications},\n  volume = {15},\n  doi = {10.3390/info15090517},\n  number = {9},\n  journal = {Information},\n  publisher = {MDPI AG},\n  author = {Mienye, Ibomoiye Domor and Swart, Theo G. and Obaido, George},\n  year = {2024},\n  month = Aug,\n  pages = {517}\n}",
   },
   {
     year: "2024",
@@ -122,10 +135,13 @@ const publications = [
       "An Improved Framework for Detecting Thyroid Disease using Filter-based Feature Selection and Stacking Ensemble",
     authors:
       "George Obaido, Okechinyere Achilonu, Blessing Ogbuokiri, Chimeremma Sandra Amadi, and collaborators",
-    venue: "IEEE Access",
+    venue: "IEEE Access, 12, 89098–89112",
     abstract:
       "In recent years, machine learning (ML) has become a pivotal tool for predicting and diagnosing thyroid disease. While many studies have explored the use of individual ML models for thyroid disease detection, the accuracy and robustness of these single-model approaches are often constrained by data imbalance and inherent model biases. This study introduces a filter-based feature selection and stacking-based ensemble ML framework, tailored specifically for thyroid disease detection. This framework capitalizes on the collective strengths of multiple base models by aggregating their predictions, aiming to surpass the predictive performance of individual models. Such an approach can also reduce screening time and costs considering few clinical attributes are used for diagnosis. Through extensive experiments conducted on a clinical thyroid disease dataset, the filter-based feature selection approach and the ensemble learning method demonstrated superior discriminative ability, reflected by improved receiver operating characteristic-area under the curve (ROC-AUC) scores of 99.9%. The proposed framework sheds light on the complementary strengths of different base models, fostering a deeper understanding of their joint predictive performance. Our findings underscore the potential of ensemble strategies to significantly improve the efficacy of ML-based detection of thyroid diseases, marking a shift from reliance on single models to more robust, collective approaches.",
-    href: "https://doi.org/10.1109/access.2024.3418974",
+    pdf: "https://repository.up.ac.za/bitstreams/dddf7abc-9694-4840-8bc9-f7c3acf148d9/download",
+    doi: "10.1109/access.2024.3418974",
+    apa: "Obaido, G., Achilonu, O., Ogbuokiri, B., Amadi, C. S., Habeebullahi, L., Ohalloran, T., Chukwu, C. W., Mienye, E. D., Aliyu, M., Fasawe, O., Modupe, I. A., Omietimi, E. J., & Aruleba, K. (2024). An Improved Framework for Detecting Thyroid Disease Using Filter-Based Feature Selection and Stacking Ensemble. IEEE Access, 12, 89098–89112. https://doi.org/10.1109/access.2024.3418974",
+    bibtex: "@article{Obaido_2024,\n  title = {An Improved Framework for Detecting Thyroid Disease Using Filter-Based Feature Selection and Stacking Ensemble},\n  volume = {12},\n  doi = {10.1109/access.2024.3418974},\n  journal = {IEEE Access},\n  publisher = {Institute of Electrical and Electronics Engineers (IEEE)},\n  author = {Obaido, George and Achilonu, Okechinyere and Ogbuokiri, Blessing and Amadi, Chimeremma Sandra and Habeebullahi, Lawal and Ohalloran, Tony and Chukwu, Chidozie Williams and Mienye, Ebikella Domor and Aliyu, Mikail and Fasawe, Olufunke and Modupe, Ibukunola Abosede and Omietimi, Erepamo Job and Aruleba, Kehinde},\n  year = {2024},\n  pages = {89098--89112}\n}",
   },
   {
     year: "2023",
@@ -136,7 +152,10 @@ const publications = [
     venue: "Responsible AI in Africa: Challenges and Opportunities",
     abstract:
       "This chapter provides an analysis into the factors that impact the effective adoption and successful implementation of artificial intelligence (AI) technologies in Africa. The study begins by defining the concept of “responsible AI” and what this means specifically for technologies developed and used within Africa. Further sections within the chapter present challenges including digital literacy, lack of local AI talent and governmental barriers that impede. The chapter also goes into an in-depth analysis of the AI startup and research landscape within the African continent, highlighting organisations of interest and concerning trends. ‘Challenges to effective AI adoption and Implementation in Africa’ concludes by envisioning what responsible AI could look like in the African context and provides actionable recommendations for making strides towards this goal.",
-    href: "https://doi.org/10.1007/978-3-031-08215-3_3",
+    pdf: "https://link.springer.com/content/pdf/10.1007/978-3-031-08215-3_3.pdf",
+    doi: "10.1007/978-3-031-08215-3_3",
+    apa: "Okolo, C. T., Aruleba, K., & Obaido, G. (2023). Responsible AI in Africa—Challenges and Opportunities. Responsible AI in Africa, 35–64. https://doi.org/10.1007/978-3-031-08215-3_3",
+    bibtex: "@inbook{Okolo_2023,\n  title = {Responsible AI in Africa---Challenges and Opportunities},\n  isbn = {9783031082153},\n  doi = {10.1007/978-3-031-08215-3_3},\n  booktitle = {Responsible AI in Africa},\n  publisher = {Springer International Publishing},\n  author = {Okolo, Chinasa T. and Aruleba, Kehinde and Obaido, George},\n  year = {2023},\n  pages = {35--64}\n}",
   },
   {
     year: "2021",
@@ -148,7 +167,10 @@ const publications = [
     venue: "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
     abstract:
       "As machine learning and data science applications grow ever more prevalent, there is an increased focus on data sharing and open data initiatives, particularly in the context of the African continent. Many argue that data sharing can support research and policy design to alleviate poverty, inequality, and derivative effects in Africa. Despite the fact that the datasets in question are often extracted from African communities, conversations around the challenges of accessing and sharing African data are too often driven by non-African stakeholders. These perspectives frequently employ a deficit narratives, often focusing on lack of education, training, and technological resources in the continent as the leading causes of friction in the data ecosystem. We argue that these narratives obfuscate and distort the full complexity of the African data sharing landscape. In particular, we use storytelling via fictional personas built from a series of interviews with African data experts to complicate dominant narratives and to provide counternarratives. Coupling these personas with research on data practices within the continent, we identify recurring barriers to data sharing as well as inequities in the distribution of data sharing benefits. In particular, we discuss issues arising from power imbalances resulting from the legacies of colonialism, ethno-centrism, and slavery, disinvestment in building trust, lack of acknowledgement of historical and present-day extractive practices, and Western-centric policies that are ill-suited to the African context. After outlining these problems, we discuss avenues for addressing them when sharing data generated in the continent.",
-    href: "https://doi.org/10.1145/3442188.3445897",
+    pdf: "https://arxiv.org/pdf/2103.01168",
+    doi: "10.1145/3442188.3445897",
+    apa: "Abebe, R., Aruleba, K., Birhane, A., Kingsley, S., Obaido, G., Remy, S. L., & Sadagopan, S. (2021). Narratives and Counternarratives on Data Sharing in Africa. Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency, 329–341. https://doi.org/10.1145/3442188.3445897",
+    bibtex: "@inproceedings{Abebe_2021,\n  series = {FAccT '21},\n  title = {Narratives and Counternarratives on Data Sharing in Africa},\n  doi = {10.1145/3442188.3445897},\n  booktitle = {Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency},\n  publisher = {ACM},\n  author = {Abebe, Rediet and Aruleba, Kehinde and Birhane, Abeba and Kingsley, Sara and Obaido, George and Remy, Sekou L. and Sadagopan, Swathi},\n  year = {2021},\n  month = Mar,\n  pages = {329--341}\n}",
   },
 ];
 
@@ -534,17 +556,13 @@ export default function Page() {
                   <span>{item.type}</span>
                 </div>
                 <h3>
-                  {item.href ? (
-                    <a className="publication-link" href={item.href} target="_blank" rel="noreferrer">
-                      {item.title}
-                    </a>
-                  ) : (
-                    item.title
-                  )}
+                  <a className="publication-link" href={`https://doi.org/${item.doi}`} target="_blank" rel="noreferrer">
+                    {item.title}
+                  </a>
                 </h3>
                 <p className="publication-authors">{highlightGeorgeObaido(item.authors)}</p>
                 <p className="publication-venue">{item.venue}</p>
-                <p className="publication-abstract">{item.abstract}</p>
+                <PaperActions abstract={item.abstract} pdf={item.pdf} doi={item.doi} apa={item.apa} bibtex={item.bibtex} />
               </article>
             ))}
           </div>
