@@ -183,6 +183,13 @@ const timeline = [
       "Lead AI research programmes and develop interdisciplinary research projects.",
   },
   {
+    years: "2022-2025",
+    role: "Director of Operations",
+    place: "ACM Conference on Equity and Access in Algorithms, Mechanisms, and Optimization (EAAMO)",
+    summary:
+      "Led conference operations and oversaw the other organizing roles.",
+  },
+  {
     years: "2022-2024",
     role: "Research Fellow",
     place: "Berkeley Institute for Data Science & Center for Human-Compatible Artificial Intelligence, UC Berkeley",
@@ -342,7 +349,7 @@ const projectAreas = [
 const service = [
   "Associate Editor for Neural Processing Letters, Molecular Oncology, and International Journal of Data Analytics and Smart Education",
   "Reviewer for NSF/NAIRR Pilot, NeurIPS (Datasets & Benchmarks), Elsevier, IEEE, Springer, JMIR, and MDPI venues",
-  "Executive Committee and Director of Operations, ACM EAAMO Conference (2021 - 2025)",
+  "Executive Committee and Director of Operations, ACM EAAMO Conference (2022-2025)",
   "Host, Berkeley Data Science Toolbox Talk Series",
 ];
 
