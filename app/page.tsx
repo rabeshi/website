@@ -1,5 +1,6 @@
 import Image from "next/image";
 import PaperActions from "./PaperActions";
+import EmailLink from "./EmailLink";
 
 function MailIcon() {
   return (
@@ -379,7 +380,7 @@ function highlightGeorgeObaido(authors: string) {
 }
 
 const socialLinks = [
-  { label: "Email", href: "mailto:rabeshi.george@gmail.com", icon: <MailIcon /> },
+  { label: "Email", href: "", icon: <MailIcon /> },
   { label: "Google Scholar", href: "https://scholar.google.com/citations?user=cCXONVYAAAAJ&hl=en&oi=ao", icon: <ScholarIcon /> },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/georgeobaido/", icon: <LinkedInIcon /> },
   { label: "GitHub", href: "https://github.com/rabeshi/", icon: <GitHubIcon /> },
@@ -455,12 +456,19 @@ export default function Page() {
               large language models and testing how safe and reliable they are.
             </p>
             <div className="hero-socials" aria-label="Profile links">
-              {socialLinks.map((link) => (
-                <a key={link.label} className="social-link" href={link.href} target="_blank" rel="noreferrer" aria-label={link.label} title={link.label}>
-                  {link.icon}
-                  <span>{link.label}</span>
-                </a>
-              ))}
+              {socialLinks.map((link) =>
+                link.label === "Email" ? (
+                  <EmailLink key={link.label} className="social-link" ariaLabel="Email" title="Email">
+                    {link.icon}
+                    <span>{link.label}</span>
+                  </EmailLink>
+                ) : (
+                  <a key={link.label} className="social-link" href={link.href} target="_blank" rel="noreferrer" aria-label={link.label} title={link.label}>
+                    {link.icon}
+                    <span>{link.label}</span>
+                  </a>
+                )
+              )}
             </div>
             <div className="hero-note">
               <span className="note-label">Currently</span>
@@ -691,7 +699,7 @@ export default function Page() {
             <h2>Get in touch about research collaborations, talks, or mentoring.</h2>
           </div>
           <div className="contact-links">
-            <a href="mailto:rabeshi.george@gmail.com">rabeshi.george@gmail.com</a>
+            <EmailLink title="Send an email">rabeshi.george[at]gmail.com</EmailLink>
             <a href="/George_Obaido_Research_Scientist_CV.pdf" target="_blank" rel="noreferrer">
               Curriculum vitae
             </a>
