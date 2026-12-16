@@ -39,7 +39,7 @@ const metrics = [
   { value: "65+", label: "peer-reviewed publications", note: "Journal articles, conference papers, and book chapters." },
   { value: "5000+", label: "citations", note: "Across machine learning and applied AI." },
   { value: "24", label: "h-index", note: "From Google Scholar." },
-  { value: "25+", label: "journals and venues served", note: "As reviewer or editor, including NeurIPS, the US National Science Foundation, IEEE, and Elsevier." },
+  { value: "25+", label: "journals and conference venues served", note: "As reviewer or editor, including NeurIPS, the US National Science Foundation, IEEE, and Elsevier." },
 ];
 
 const focusAreas = [
