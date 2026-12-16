@@ -1,10 +1,36 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const description =
+  "George Obaido, Research Program Director at UC Berkeley, builds trustworthy AI for high-stakes decisions: healthcare AI, agentic AI and AI safety, and applied machine learning.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://gobaido.com"),
   title: "George Obaido | Research | Service",
-  description:
-    "George Obaido is a research scientist working on AI for high-stakes applications, interpretable AI for healthcare, and applied machine learning, with an emerging focus on AI safety.",
+  description,
+  alternates: {
+    canonical: "/",
+  },
+  authors: [{ name: "George Obaido", url: "https://gobaido.com" }],
+  openGraph: {
+    type: "profile",
+    url: "/",
+    siteName: "George Obaido",
+    title: "George Obaido | Research | Service",
+    description,
+    locale: "en_US",
+    firstName: "George",
+    lastName: "Obaido",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "George Obaido | Research | Service",
+    description,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({

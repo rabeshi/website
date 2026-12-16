@@ -378,9 +378,43 @@ const socialLinks = [
   { label: "GitHub", href: "https://github.com/rabeshi/", icon: <GitHubIcon /> },
 ];
 
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "George Obaido",
+  honorificSuffix: "PhD",
+  url: "https://gobaido.com",
+  image: "https://gobaido.com/george-hero-portrait.jpg",
+  jobTitle: "Research Program Director",
+  worksFor: {
+    "@type": "CollegeOrUniversity",
+    name: "University of California, Berkeley",
+    department: "College of Computing, Data Science and Society",
+  },
+  alumniOf: { "@type": "CollegeOrUniversity", name: "University of the Witwatersrand" },
+  knowsAbout: [
+    "Artificial intelligence",
+    "Machine learning",
+    "AI safety",
+    "Agentic AI",
+    "Interpretable machine learning",
+    "Healthcare AI",
+    "Large language model evaluation",
+  ],
+  sameAs: [
+    "https://scholar.google.com/citations?user=cCXONVYAAAAJ",
+    "https://www.linkedin.com/in/georgeobaido/",
+    "https://github.com/rabeshi/",
+  ],
+};
+
 export default function Page() {
   return (
     <main className="page-shell">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd).replace(/</g, "\\u003c") }}
+      />
       <header className="topbar">
         <div className="wrap topbar-inner">
           <a className="wordmark" href="#home">
