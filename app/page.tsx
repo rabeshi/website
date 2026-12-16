@@ -67,61 +67,88 @@ const focusAreas = [
 const publications = [
   {
     year: "2026",
+    date: "2026",
     type: "Preprint",
     title:
       "Integration of Artificial Intelligence and Machine Learning into African Nutrition: Missed Opportunities for Public Health",
     authors:
       "Isabel Madzorera, Boma Levy-Braide, Tafadzwa Nyanhanda, Chinwe Obudulu, Biniyam Tesfaye Banjaw, Gugulethu Moyo, Mehreen Hai, and George Obaido",
     venue: "SSRN",
+    abstract:
+      "The African continent faces a myriad of problems affecting its food and nutrition systems, including the double burden of malnutrition, a complex coexistence of persistent undernutrition and micronutrient deficiencies and increasing obesity and diet-related non-communicable diseases, compounded by climate change. While artificial intelligence (AI) and machine learning (ML) are rapidly transforming healthcare and medicine, their integration into global nutrition and food systems trails significantly. In this Viewpoint, we argue that Africa cannot adequately address these systematic nutrition and health challenges without harnessing the strength of AI and machine learning-based tools, technologies and approaches, concurrently with proven, effective nutrition interventions. Current barriers to integrating AI in Africa include limited financial and technological resources, a lack of prospective data and sparse dietary data, limited analytical capacity, weak AI governance, and poor private sector engagement in public-good AI. High-income countries have prioritized precision nutrition, individualized risk prediction, and individual diet assessment tools. We argue that in Africa and other low- and middle-income countries, AI can be leveraged to enhance critical functions of nutrition systems, including service delivery, behavior change communication with chatbots and local language tools, nutrition surveillance, and evidence-informed decision-making, among other roles. To unlock this potential, African countries must invest in data systems and digital infrastructure, capacity building, research and innovation ecosystems, robust governance and ethics, and equitable frameworks. Ultimately, all these require global and local collaboration and funding to ensure the continent reaches its full potential.",
     href: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7342920",
   },
   {
     year: "2025",
+    date: "March 2025",
     type: "Review article",
     title: "Deep Convolutional Neural Networks in Medical Image Analysis: A Review",
     authors: "Ibomoiye Domor Mienye, Theo G. Swart, George Obaido, Matt Jordan, and Philip Ilono",
     venue: "Information, 16(3), 195",
+    abstract:
+      "Deep convolutional neural networks (CNNs) have revolutionized medical image analysis by enabling the automated learning of hierarchical features from complex medical imaging datasets. This review provides a focused analysis of CNN evolution and architectures as applied to medical image analysis, highlighting their application and performance in different medical fields, including oncology, neurology, cardiology, pulmonology, ophthalmology, dermatology, and orthopedics. The paper also explores challenges specific to medical imaging and outlines trends and future research directions. This review aims to serve as a valuable resource for researchers and practitioners in healthcare and artificial intelligence.",
+    href: "https://doi.org/10.3390/info16030195",
   },
   {
     year: "2024",
+    date: "July 2024",
     type: "Journal article",
     title:
       "Supervised Machine Learning in Drug Discovery and Development: Algorithms, Applications, Challenges, and Prospects",
     authors:
       "George Obaido, Ibomoiye Domor Mienye, Oluwaseun F. Egbelowo, Ikiomoye Douglas Emmanuel, Adeola Ogunleye, and collaborators",
     venue: "Machine Learning with Applications, 17, 100576",
+    abstract:
+      "Drug discovery and development is a time-consuming process that involves identifying, designing, and testing new drugs to address critical medical needs. In recent years, machine learning (ML) has played a vital role in technological advancements and has shown promising results in various drug discovery and development stages. ML can be categorized into supervised, unsupervised, semi-supervised, and reinforcement learning. Supervised learning is the most used category, helping organizations solve several real-world problems. This study presents a comprehensive survey of supervised learning algorithms in drug design and development, focusing on their learning process and succinct mathematical formulations, which are lacking in the literature. Additionally, the study discusses widely encountered challenges in applying supervised learning for drug discovery and potential solutions. This study will be beneficial to researchers and practitioners in the pharmaceutical industry as it provides a simplified yet comprehensive review of the main concepts, algorithms, challenges, and prospects in supervised learning.",
+    href: "https://doi.org/10.1016/j.mlwa.2024.100576",
   },
   {
     year: "2024",
+    date: "August 2024",
     type: "Review article",
     title:
       "Recurrent Neural Networks: A Comprehensive Review of Architectures, Variants, and Applications",
     authors: "Ibomoiye Domor Mienye, Theo G. Swart, and George Obaido",
     venue: "Information, 15(9), 517",
+    abstract:
+      "Recurrent neural networks (RNNs) have significantly advanced the field of machine learning (ML) by enabling the effective processing of sequential data. This paper provides a comprehensive review of RNNs and their applications, highlighting advancements in architectures, such as long short-term memory (LSTM) networks, gated recurrent units (GRUs), bidirectional LSTM (BiLSTM), echo state networks (ESNs), peephole LSTM, and stacked LSTM. The study examines the application of RNNs to different domains, including natural language processing (NLP), speech recognition, time series forecasting, autonomous vehicles, and anomaly detection. Additionally, the study discusses recent innovations, such as the integration of attention mechanisms and the development of hybrid models that combine RNNs with convolutional neural networks (CNNs) and transformer architectures. This review aims to provide ML researchers and practitioners with a comprehensive overview of the current state and future directions of RNN research.",
+    href: "https://doi.org/10.3390/info15090517",
   },
   {
     year: "2024",
+    date: "2024",
     type: "Journal article",
     title:
       "An Improved Framework for Detecting Thyroid Disease using Filter-based Feature Selection and Stacking Ensemble",
     authors:
       "George Obaido, Okechinyere Achilonu, Blessing Ogbuokiri, Chimeremma Sandra Amadi, and collaborators",
     venue: "IEEE Access",
+    abstract:
+      "In recent years, machine learning (ML) has become a pivotal tool for predicting and diagnosing thyroid disease. While many studies have explored the use of individual ML models for thyroid disease detection, the accuracy and robustness of these single-model approaches are often constrained by data imbalance and inherent model biases. This study introduces a filter-based feature selection and stacking-based ensemble ML framework, tailored specifically for thyroid disease detection. This framework capitalizes on the collective strengths of multiple base models by aggregating their predictions, aiming to surpass the predictive performance of individual models. Such an approach can also reduce screening time and costs considering few clinical attributes are used for diagnosis. Through extensive experiments conducted on a clinical thyroid disease dataset, the filter-based feature selection approach and the ensemble learning method demonstrated superior discriminative ability, reflected by improved receiver operating characteristic-area under the curve (ROC-AUC) scores of 99.9%. The proposed framework sheds light on the complementary strengths of different base models, fostering a deeper understanding of their joint predictive performance. Our findings underscore the potential of ensemble strategies to significantly improve the efficacy of ML-based detection of thyroid diseases, marking a shift from reliance on single models to more robust, collective approaches.",
+    href: "https://doi.org/10.1109/access.2024.3418974",
   },
   {
     year: "2023",
+    date: "2023",
     type: "Book chapter",
     title: "Challenges to Effective AI Adoption and Implementation in Africa",
     authors: "Chinasa Okolo, Kehinde Aruleba, and George Obaido",
     venue: "Responsible AI in Africa: Challenges and Opportunities",
+    abstract:
+      "This chapter provides an analysis into the factors that impact the effective adoption and successful implementation of artificial intelligence (AI) technologies in Africa. The study begins by defining the concept of “responsible AI” and what this means specifically for technologies developed and used within Africa. Further sections within the chapter present challenges including digital literacy, lack of local AI talent and governmental barriers that impede. The chapter also goes into an in-depth analysis of the AI startup and research landscape within the African continent, highlighting organisations of interest and concerning trends. ‘Challenges to effective AI adoption and Implementation in Africa’ concludes by envisioning what responsible AI could look like in the African context and provides actionable recommendations for making strides towards this goal.",
+    href: "https://doi.org/10.1007/978-3-031-08215-3_3",
   },
   {
     year: "2021",
+    date: "March 2021",
     type: "Conference paper",
     title: "Narratives and Counternarratives on Data Sharing in and for Africa",
     authors:
       "Rediet Abebe, Kehinde Aruleba, Sara Kingsley, George Obaido, Sekou Remy, and collaborators",
     venue: "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+    abstract:
+      "As machine learning and data science applications grow ever more prevalent, there is an increased focus on data sharing and open data initiatives, particularly in the context of the African continent. Many argue that data sharing can support research and policy design to alleviate poverty, inequality, and derivative effects in Africa. Despite the fact that the datasets in question are often extracted from African communities, conversations around the challenges of accessing and sharing African data are too often driven by non-African stakeholders. These perspectives frequently employ a deficit narratives, often focusing on lack of education, training, and technological resources in the continent as the leading causes of friction in the data ecosystem. We argue that these narratives obfuscate and distort the full complexity of the African data sharing landscape. In particular, we use storytelling via fictional personas built from a series of interviews with African data experts to complicate dominant narratives and to provide counternarratives. Coupling these personas with research on data practices within the continent, we identify recurring barriers to data sharing as well as inequities in the distribution of data sharing benefits. In particular, we discuss issues arising from power imbalances resulting from the legacies of colonialism, ethno-centrism, and slavery, disinvestment in building trust, lack of acknowledgement of historical and present-day extractive practices, and Western-centric policies that are ill-suited to the African context. After outlining these problems, we discuss avenues for addressing them when sharing data generated in the continent.",
+    href: "https://doi.org/10.1145/3442188.3445897",
   },
 ];
 
@@ -162,18 +189,31 @@ const projectAreas = [
     projects: [
       {
         title: "InfoSecBench",
+        year: "2026",
+        status: "In development",
+        highlight: "250 scenarios \u00b7 5 categories",
+        tech: ["Python", "LLM evaluation", "CLI"],
         description:
           "A 250-scenario benchmark that tests how large language models handle information security, from technical knowledge to resisting attacks.",
         links: [{ label: "Code", href: "https://github.com/rabeshi/infosecbench" }],
       },
       {
         title: "NaijaRefuse-Bench",
+        year: "2026",
+        status: "Pilot",
+        highlight: "30 requests \u00d7 3 language versions",
+        tech: ["Benchmark design", "Multilingual evaluation"],
         description:
           "A pilot benchmark that checks whether models wrongly refuse harmless requests written in Nigerian Pidgin, or in a mix of English and Pidgin.",
         links: [{ label: "Code", href: "https://github.com/rabeshi/NaijaRefuse-Bench" }],
       },
       {
         title: "AI Safety Toolkit Hub",
+        year: "2026",
+        status: "Live",
+        highlight: "92 tools catalogued \u00b7 15 method guides",
+        tech: ["Python", "Red teaming", "Agent safety"],
+        image: "/projects/ai-safety-toolkit.webp",
         description:
           "A beginner's guide to testing AI models and agents for safety, with tutorials and a catalogue of 92 benchmarks, datasets, and tools.",
         links: [{ label: "Website", href: "https://rabeshi.github.io/AI-Safety-Toolkits/" }, { label: "Code", href: "https://github.com/rabeshi/AI-Safety-Toolkits" }],
@@ -185,12 +225,19 @@ const projectAreas = [
     projects: [
       {
         title: "Medical Guardrail",
+        year: "2026",
+        status: "Prototype",
+        tech: ["Python", "Gradio", "LLM Guard"],
         description:
           "A safety layer for medical chatbots that removes personal details, keeps prompts on approved topics, and checks answers against trusted medical sources.",
         links: [{ label: "Code", href: "https://github.com/rabeshi/Guardrails-app" }],
       },
       {
         title: "Paratuberculosis image classification",
+        year: "2026",
+        status: "Research code",
+        highlight: "349 tissue images",
+        tech: ["PyTorch", "Swin Transformer", "XGBoost"],
         description:
           "Classifies tissue images for Johne's disease in livestock by combining a Swin Transformer with texture features and XGBoost.",
         links: [{ label: "Code", href: "https://github.com/rabeshi/Paratuberculosis" }],
@@ -202,6 +249,10 @@ const projectAreas = [
     projects: [
       {
         title: "Counterfactual explanations for credit risk",
+        year: "2026",
+        status: "Research code",
+        highlight: "5 models \u00b7 3 datasets",
+        tech: ["Python", "scikit-learn", "DiCE", "XGBoost"],
         description:
           "Compares how the choice of model changes the advice given to loan applicants predicted to default, across five models and three credit datasets.",
         links: [{ label: "Code", href: "https://github.com/rabeshi/Counterfactuals-Credit-Risk" }],
@@ -213,15 +264,24 @@ const projectAreas = [
     projects: [
       {
         title: "AfricWatch",
+        year: "2026",
+        status: "Live",
+        highlight: "Malaria & HPV \u00b7 WHO data",
+        tech: ["Next.js", "FastAPI", "Plotly"],
+        image: "/projects/africwatch.webp",
         description:
           "A public platform that maps WHO data on malaria and HPV across Africa, with forecasts and risk scores for health planners.",
-        links: [{ label: "Live site", href: "https://africwatch.vercel.app/" }, { label: "Code", href: "https://github.com/rabeshi/AfricWatch" }],
+        links: [{ label: "Website", href: "https://africwatch.vercel.app/" }, { label: "Code", href: "https://github.com/rabeshi/AfricWatch" }],
       },
       {
         title: "Open South",
+        year: "2023",
+        status: "Live",
+        tech: ["Python", "Docker", "udata"],
+        image: "/projects/open-south.webp",
         description:
           "An open data platform for the Global South, which I presented at the Berkeley Institute for Data Science in 2023.",
-        links: [{ label: "Code", href: "https://github.com/rabeshi/Open-South-data" }],
+        links: [{ label: "Website", href: "https://opensouth.io" }, { label: "Code", href: "https://github.com/rabeshi/Open-South-data" }],
       },
     ],
   },
@@ -230,6 +290,10 @@ const projectAreas = [
     projects: [
       {
         title: "Legal research assistant",
+        year: "2026",
+        status: "Prototype",
+        highlight: "4,000+ court judgments",
+        tech: ["RAG", "Mistral", "Chroma", "Streamlit"],
         description:
           "A chatbot that searches more than 4,000 South African Supreme Court of Appeal judgments and summarises the cases relevant to a question.",
         links: [{ label: "Code", href: "https://github.com/rabeshi/SAlegalchat-bot" }],
@@ -241,9 +305,13 @@ const projectAreas = [
     projects: [
       {
         title: "AI-Evidence Hub",
+        year: "2026",
+        status: "Prototype",
+        tech: ["Next.js", "TypeScript", "Data visualisation"],
+        image: "/projects/ai-evidence-hub.webp",
         description:
           "A prototype dashboard that helps African Science Granting Councils track grants, funding, project progress, and research outputs.",
-        links: [{ label: "Code", href: "https://github.com/rabeshi/AI-EvidenceHub" }],
+        links: [{ label: "Website", href: "https://ai-evidence-hub.vercel.app" }, { label: "Code", href: "https://github.com/rabeshi/AI-EvidenceHub" }],
       },
     ],
   },
@@ -404,18 +472,37 @@ export default function Page() {
               <h3 className="project-area-title">{group.area}</h3>
               <ul className="project-list">
                 {group.projects.map((project) => (
-                  <li className="project-item" key={project.title}>
-                    <div className="project-item-head">
-                      <h4>{project.title}</h4>
-                      <span className="project-links">
-                        {project.links.map((link) => (
-                          <a key={link.href} className="text-link" href={link.href} target="_blank" rel="noreferrer">
-                            {link.label}
-                          </a>
+                  <li className={`project-item${"image" in project ? " has-image" : ""}`} key={project.title}>
+                    <div className="project-body">
+                      <div className="project-item-head">
+                        <h4>{project.title}</h4>
+                        <span className="project-links">
+                          {project.links.map((link) => (
+                            <a key={link.href} className="text-link" href={link.href} target="_blank" rel="noreferrer">
+                              {link.label}
+                            </a>
+                          ))}
+                        </span>
+                      </div>
+                      <p className="project-meta">
+                        <span>{project.year}</span>
+                        <span className={`project-status status-${project.status.toLowerCase().replace(/\s+/g, "-")}`}>
+                          {project.status}
+                        </span>
+                        {"highlight" in project && <span className="project-highlight">{project.highlight}</span>}
+                      </p>
+                      <p>{project.description}</p>
+                      <ul className="project-tech" aria-label="Tools used">
+                        {project.tech.map((t) => (
+                          <li key={t}>{t}</li>
                         ))}
-                      </span>
+                      </ul>
                     </div>
-                    <p>{project.description}</p>
+                    {"image" in project && (
+                      <a className="project-shot" href={project.links[0].href} target="_blank" rel="noreferrer" tabIndex={-1} aria-hidden="true">
+                        <Image src={project.image as string} alt="" width={960} height={600} sizes="(max-width: 720px) 100vw, 280px" />
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>
@@ -430,16 +517,20 @@ export default function Page() {
             <div>
               <p className="kicker">Publications</p>
               <h2>Selected papers</h2>
+              <p>
+                A few papers that best represent what I work on. The full list is on{" "}
+                <a className="text-link" href="https://scholar.google.com/citations?user=cCXONVYAAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer">
+                  Google Scholar
+                </a>
+                .
+              </p>
             </div>
-            <a className="text-link" href="https://scholar.google.com/citations?user=cCXONVYAAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer">
-              View full profile
-            </a>
           </div>
           <div className="publication-list">
             {publications.map((item) => (
               <article className="publication-card" key={item.title}>
                 <div className="publication-topline">
-                  <span>{item.year}</span>
+                  <span>{item.date}</span>
                   <span>{item.type}</span>
                 </div>
                 <h3>
@@ -453,6 +544,7 @@ export default function Page() {
                 </h3>
                 <p className="publication-authors">{highlightGeorgeObaido(item.authors)}</p>
                 <p className="publication-venue">{item.venue}</p>
+                <p className="publication-abstract">{item.abstract}</p>
               </article>
             ))}
           </div>
