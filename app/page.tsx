@@ -147,9 +147,9 @@ const publications = [
     year: "2023",
     date: "2023",
     type: "Book chapter",
-    title: "Challenges to Effective AI Adoption and Implementation in Africa",
+    title: "Responsible AI in Africa—Challenges and Opportunities",
     authors: "Chinasa Okolo, Kehinde Aruleba, and George Obaido",
-    venue: "Responsible AI in Africa: Challenges and Opportunities",
+    venue: "Responsible AI in Africa, Springer, pp. 35–64",
     abstract:
       "This chapter provides an analysis into the factors that impact the effective adoption and successful implementation of artificial intelligence (AI) technologies in Africa. The study begins by defining the concept of “responsible AI” and what this means specifically for technologies developed and used within Africa. Further sections within the chapter present challenges including digital literacy, lack of local AI talent and governmental barriers that impede. The chapter also goes into an in-depth analysis of the AI startup and research landscape within the African continent, highlighting organisations of interest and concerning trends. ‘Challenges to effective AI adoption and Implementation in Africa’ concludes by envisioning what responsible AI could look like in the African context and provides actionable recommendations for making strides towards this goal.",
     pdf: "https://link.springer.com/chapter/10.1007/978-3-031-08215-3_3",
