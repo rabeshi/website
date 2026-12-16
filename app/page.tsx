@@ -152,7 +152,7 @@ const publications = [
     venue: "Responsible AI in Africa: Challenges and Opportunities",
     abstract:
       "This chapter provides an analysis into the factors that impact the effective adoption and successful implementation of artificial intelligence (AI) technologies in Africa. The study begins by defining the concept of “responsible AI” and what this means specifically for technologies developed and used within Africa. Further sections within the chapter present challenges including digital literacy, lack of local AI talent and governmental barriers that impede. The chapter also goes into an in-depth analysis of the AI startup and research landscape within the African continent, highlighting organisations of interest and concerning trends. ‘Challenges to effective AI adoption and Implementation in Africa’ concludes by envisioning what responsible AI could look like in the African context and provides actionable recommendations for making strides towards this goal.",
-    pdf: "https://link.springer.com/content/pdf/10.1007/978-3-031-08215-3_3.pdf",
+    pdf: "https://link.springer.com/chapter/10.1007/978-3-031-08215-3_3",
     doi: "10.1007/978-3-031-08215-3_3",
     apa: "Okolo, C. T., Aruleba, K., & Obaido, G. (2023). Responsible AI in Africa—Challenges and Opportunities. Responsible AI in Africa, 35–64. https://doi.org/10.1007/978-3-031-08215-3_3",
     bibtex: "@inbook{Okolo_2023,\n  title = {Responsible AI in Africa---Challenges and Opportunities},\n  isbn = {9783031082153},\n  doi = {10.1007/978-3-031-08215-3_3},\n  booktitle = {Responsible AI in Africa},\n  publisher = {Springer International Publishing},\n  author = {Okolo, Chinasa T. and Aruleba, Kehinde and Obaido, George},\n  year = {2023},\n  pages = {35--64}\n}",
